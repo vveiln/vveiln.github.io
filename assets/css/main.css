@@ -61,6 +61,7 @@ body {
 .nav-links a:hover,
 .nav-links a.active {
     color: var(--accent);
+    text-decoration: underline;
 }
 
 /* ===== Layout ===== */
@@ -71,6 +72,7 @@ body {
 }
 
 /* ===== Typography ===== */
+
 h2 {
     color: var(--accent);
     text-align: left;
@@ -165,6 +167,12 @@ ul {
     max-width: 650px;
 }
 
+.post h1 {
+    color: var(--accent);
+    text-align: left;
+    margin-bottom: 24px;
+}
+
 .post-content {
     margin: 32px 0;
 }
@@ -172,6 +180,11 @@ ul {
 .post-content p {
     margin-bottom: 20px;
 }
+    
+.post-content a:hover {
+    text-decoration: underline;
+}
+
 
 .back-link {
     display: inline-block;
